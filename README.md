@@ -29,11 +29,13 @@ See [docs/INSTALL.md](docs/INSTALL.md) for detailed setup and usage instructions
 
 ## Using the program
 
-Run the following command after you have found the correct folder:
+Run `loglens.py` from the repository root using `--file <path>` to specify a CSV log file and an optional `--level <severity>` flag (default is `ALL`) to filter by severity:
 
-`loglens --input mylog.csv --severity error`
+```bash
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
 
-The software scans your log, fixes mistakes, and shows you what went wrong. You will see a number once it is finished. You can also run it on real production files without worrying about any side effects.
+LogLens prints a single summary line in the format `Records matching <LEVEL>: <count>`.
 
 ## Input format
 

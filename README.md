@@ -39,7 +39,9 @@ LogLens prints a single summary line in the format `Records matching <LEVEL>: <c
 
 ## Input format
 
-The input should be a CSV file. Log files tend to have fields describing the time and what happened, but LogLens is flexible and will work with whatever columns your monitoring system uses. A small example is included somewhere in this repository.
+The input must be a CSV file containing a header row with three required columns: `timestamp`, `level`, and `message`.
+
+An example is included at `data/sample_logs.csv`.
 
 ## Questions
 

@@ -6,9 +6,10 @@ Designed for undergraduate computing students and new technical interns, LogLens
 
 See [docs/INSTALL.md](docs/INSTALL.md) for setup and usage instructions.
 
-## Requirements and things
+## Requirements
 
-You need Python. Most computers already have it, and version 3.6 or later should be good enough. It works on Windows, Mac, and Linux. Other than that, there is not much to know.
+- **Python 3.10 or newer:** LogLens only uses the Python standard library, so no `pip` installation or third-party packages are necessary.
+- **Command-line terminal:** Commands in this documentation use `python`, although some systems may use `python3` or `py` instead.
 
 ## Get started
 

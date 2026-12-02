@@ -45,4 +45,6 @@ An example is included at `data/sample_logs.csv`.
 
 ## Questions
 
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+If you run into any trouble or have questions, check [docs/INSTALL.md](docs/INSTALL.md) for setup and usage details or open an issue in this repository. When reporting an issue, include the command you ran, the error message or output you received, and your Python version and operating system. Please do not post private or sensitive log data.
+
+
